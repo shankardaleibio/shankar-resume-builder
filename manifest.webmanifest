@@ -1,13 +1,13 @@
 {
-  "name": "Shankar Resume Builder",
-  "short_name": "Resume Builder",
-  "description": "Create professional resumes and export them as PDF.",
-  "start_url": "./",
+  "name": "Shankar Resume Builder — By Shankar Dalei",
+  "short_name": "Shankar CV",
+  "description": "Offline-ready Resume & CV Builder PWA by Shankar Dalei featuring the classic blue-and-white CV layout and 12 professional templates.",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0b1220",
-  "theme_color": "#101827",
+  "background_color": "#070b16",
+  "theme_color": "#090e1c",
   "icons": [
     {
       "src": "./icons/icon-192.png",
